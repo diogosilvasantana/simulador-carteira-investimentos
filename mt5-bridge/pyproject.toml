@@ -3,7 +3,7 @@ name = "mt5-bridge"
 version = "0.1.0"
 description = "Ponte entre o MetaTrader 5 e o backend do simulador de carteira"
 requires-python = ">=3.12"
-dependencies = ["websockets>=14"]
+dependencies = ["websockets>=17.4"]
 
 [project.optional-dependencies]
 # Só instalável no Windows, onde roda o terminal MT5
